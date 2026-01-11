@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - WanderWise</title>
+    <link rel="preload" href="../assets/css/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/navbar.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/destination.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/destination.css">
+</head>
+<body>
+    <div id="header"></div>
+    
+    <main>
+        <!-- Page Title Section -->
+        <section class="page-title">
+            <div class="container">
+                <h1 class="title handwritten">Explore Our Destinations</h1>
+            </div>
+        </section>
+
+        <!-- Search & Filters Section -->
+        <section class="search-filters">
+            <div class="container">
+                <div class="search-bar">
+                    <input type="text" class="search-input" placeholder="Search for cities, countries, or attractions...">
+                </div>
+                <div class="filters-container">
+                    <button class="filter-chip" data-filter="europe">Europe</button>
+                    <button class="filter-chip" data-filter="asia">Asia</button>
+                    <button class="filter-chip" data-filter="north-america">North America</button>
+                    <button class="filter-chip" data-filter="south-america">South America</button>
+                    <button class="filter-chip" data-filter="africa">Africa</button>
+                    <button class="filter-chip" data-filter="australia">Australia</button>
+                    <button class="filter-chip" data-filter="antarctica">Antarctica</button>
+                    <button class="filter-chip clear-filters" data-filter="all">Clear Filters</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="main-content">
+            <div class="container">
+                <!-- Destinations Grid -->
+                <div class="destinations-grid">
+                    <!-- Destination Card 1 -->
+                    <div class="destination-card" data-region="europe">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/santorini.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Santorini</h3>
+                            <span class="destination-country">Greece</span>
+                            <p class="destination-description">Experience the stunning sunsets and white-washed buildings of this iconic Greek island.</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination Card 2 -->
+                    <div class="destination-card" data-region="asia">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/tokyo.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Tokyo</h3>
+                            <span class="destination-country">Japan</span>
+                            <p class="destination-description">Dive into the vibrant culture and cutting-edge technology of Japan's capital city.</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination Card 3 -->
+                    <div class="destination-card" data-region="asia">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/bali.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Bali</h3>
+                            <span class="destination-country">Indonesia</span>
+                            <p class="destination-description">Discover the tropical paradise of Bali with its beautiful beaches and rich culture.</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination Card 4 -->
+                    <div class="destination-card" data-region="north-america">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/newyork.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">New York City</h3>
+                            <span class="destination-country">USA</span>
+                            <p class="destination-description">Experience the energy of the Big Apple with its iconic landmarks and diverse culture.</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination Card 5 -->
+                    <div class="destination-card" data-region="europe">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/paris.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Paris</h3>
+                            <span class="destination-country">France</span>
+                            <p class="destination-description">Fall in love with the romantic streets, cuisine, and art of the City of Light.</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination Card 6 -->
+                    <div class="destination-card" data-region="australia">
+                        <div class="destination-image" style="background-image: url('../assets/images/destinations/sydney.jpg');">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Sydney</h3>
+                            <span class="destination-country">Australia</span>
+                            <p class="destination-description">Explore the iconic harbor, beaches, and vibrant culture of Australia's largest city.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <!-- Quick Links Card -->
+                    <div class="sidebar-card">
+                        <h3 class="sidebar-title">Quick Links</h3>
+                        <ul class="quick-links">
+                            <li><span>🌍</span> <a href="#">Popular Destinations</a></li>
+                            <li><span>✈️</span> <a href="#">Travel Guides</a></li>
+                            <li><span>🏔️</span> <a href="#">Adventure Trips</a></li>
+                            <li><span>🏖️</span> <a href="#">Beach Holidays</a></li>
+                            <li><span>🏛️</span> <a href="#">Cultural Tours</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Featured Destination Card -->
+                    <div class="sidebar-card">
+                        <h3 class="sidebar-title">Featured Destination</h3>
+                        <div class="featured-destination">
+                            <div class="featured-image" style="background-image: url('../assets/images/destinations/santorini-feature.jpg');">
+                            </div>
+                            <h4 class="featured-title">Santorini, Greece</h4>
+                            <p class="featured-description">Experience the stunning sunsets and white-washed buildings of this iconic Greek island.</p>
+                            <a href="#" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Load More Section -->
+        <section class="load-more-section">
+            <div class="container">
+                <button class="load-more-btn">Load More Destinations</button>
+            </div>
+        </section>
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script src="../assets/js/data-manager.js" defer></script>
+    <script src="../assets/js/navbar.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/destination.js" defer></script>
+</body>
+</html>

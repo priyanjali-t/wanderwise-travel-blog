@@ -1,0 +1,110 @@
+/* Categories Page Styles */
+/* Contains styles for the Categories page layout and components */
+
+/* Page Title Section */
+.page-title {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.page-title .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.title.handwritten {
+    font-family: 'Brush Script MT', cursive, sans-serif;
+    font-size: 2.5rem;
+    color: #333;
+    margin: 0;
+}
+
+/* Categories Grid Section */
+.categories-section {
+    padding: 40px 20px;
+}
+
+.categories-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Category Card Styles */
+.category-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.category-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+.category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.category-content {
+    padding: 20px;
+}
+
+.category-title {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.category-title.handwritten {
+    font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.category-description {
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .title.handwritten {
+        font-size: 2rem;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr; /* 1 column on mobile */
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+    }
+}
+
+@media (min-width: 1025px) {
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+    }
+}

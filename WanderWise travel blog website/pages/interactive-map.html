@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Map - WanderWise</title>
+    <link rel="preload" href="../assets/css/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/navbar.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/interactive-map.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/interactive-map.css">
+</head>
+<body>
+    <div id="header"></div>
+    
+    <main>
+        <!-- Interactive Map Section -->
+        <section class="map-container">
+            <!-- Map markers positioned absolutely over the map -->
+            <div class="map-marker marker-santorini" data-location="Santorini, Greece">
+                <div class="marker-tooltip">Santorini, Greece</div>
+            </div>
+            <div class="map-marker marker-paris" data-location="Paris, France">
+                <div class="marker-tooltip">Paris, France</div>
+            </div>
+            <div class="map-marker marker-tokyo" data-location="Tokyo, Japan">
+                <div class="marker-tooltip">Tokyo, Japan</div>
+            </div>
+            <div class="map-marker marker-new-york" data-location="New York, USA">
+                <div class="marker-tooltip">New York, USA</div>
+            </div>
+            <div class="map-marker marker-sydney" data-location="Sydney, Australia">
+                <div class="marker-tooltip">Sydney, Australia</div>
+            </div>
+            <div class="map-marker marker-cape-town" data-location="Cape Town, South Africa">
+                <div class="marker-tooltip">Cape Town, South Africa</div>
+            </div>
+            <div class="map-marker marker-machu-picchu" data-location="Machu Picchu, Peru">
+                <div class="marker-tooltip">Machu Picchu, Peru</div>
+            </div>
+            <div class="map-marker marker-dubai" data-location="Dubai, UAE">
+                <div class="marker-tooltip">Dubai, UAE</div>
+            </div>
+        </section>
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script src="../assets/js/data-manager.js" defer></script>
+    <script src="../assets/js/navbar.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/interactive-map.js" defer></script>
+</body>
+</html>

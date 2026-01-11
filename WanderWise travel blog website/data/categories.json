@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Beach",
+      "description": "Beach and coastal destinations",
+      "image": "beach-category.jpg",
+      "count": 5
+    },
+    {
+      "id": 2,
+      "name": "Mountain",
+      "description": "Mountain and hiking destinations",
+      "image": "mountain-category.jpg",
+      "count": 3
+    },
+    {
+      "id": 3,
+      "name": "City",
+      "description": "Urban and city experiences",
+      "image": "city-category.jpg",
+      "count": 7
+    }
+  ]
+}

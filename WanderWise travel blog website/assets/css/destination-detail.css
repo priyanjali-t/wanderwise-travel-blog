@@ -1,0 +1,258 @@
+/* Destination Detail Page Styles */
+/* Contains styles for the Destination Detail page layout and components */
+
+/* Hero Section */
+.hero {
+    height: 75vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/destinations/patagonia-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.plan-journey-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #fd7e14; /* Brand orange */
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.plan-journey-btn:hover {
+    background-color: #e06a0f;
+}
+
+/* Content Sections */
+.destination-overview,
+.highlights-section,
+.quick-facts-section,
+.explore-locations,
+.related-blogs,
+.travel-tips {
+    padding: 60px 20px;
+}
+
+.content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #333;
+    font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.overview-content {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Highlights Section */
+.highlights-list {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+.highlights-list li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Quick Facts Section */
+.quick-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.fact-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.fact-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.fact-value {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Explore Key Locations Section */
+.location-map {
+    width: 100%;
+    height: 400px;
+    background-image: url('../images/destinations/patagonia-map.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+/* Related Travel Blogs Section */
+.blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.blog-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-title {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.blog-description {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.read-more-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.read-more-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Travel Tips & Packing Suggestions */
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tips-column {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.column-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.tips-list {
+    padding-left: 20px;
+}
+
+.tips-list li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .tips-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .destination-overview,
+    .highlights-section,
+    .quick-facts-section,
+    .explore-locations,
+    .related-blogs,
+    .travel-tips {
+        padding: 40px 20px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .blogs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1025px) {
+    .blogs-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

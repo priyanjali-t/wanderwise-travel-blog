@@ -1,0 +1,228 @@
+/* Blog Page Styles */
+/* Contains styles for the Blog Listing page layout and components */
+
+/* Page Title Section */
+.page-title {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.page-title .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-title .handwritten {
+    font-family: 'Brush Script MT', cursive, sans-serif;
+    font-size: 2.5rem;
+    color: #333;
+    margin: 0;
+}
+
+/* Category Filter Tabs */
+.category-filters {
+    padding: 20px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: #e9ecef;
+}
+
+.filter-btn.active {
+    background-color: #fd7e14; /* Brand orange */
+    color: white;
+    border-color: #fd7e14;
+}
+
+/* Blog Grid Section */
+.blog-grid {
+    padding: 40px 20px;
+}
+
+.blog-grid .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.blog-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Blog Card Styles */
+.blog-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.blog-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+.blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.category-pill {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-title {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.blog-title.handwritten {
+    font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.blog-description {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.blog-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.read-more {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.read-more:hover {
+    background-color: #0056b3;
+}
+
+/* Load More Button */
+.load-more-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.load-more-btn {
+    padding: 12px 30px;
+    background-color: #fd7e14; /* Brand orange */
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.load-more-btn:hover {
+    background-color: #e06a0f;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-title .handwritten {
+        font-size: 2rem;
+    }
+    
+    .filter-tabs {
+        flex-direction: row;
+        justify-content: center;
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+    
+    .blog-cards {
+        grid-template-columns: 1fr; /* 1 column on mobile */
+    }
+    
+    .blog-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .blog-cards {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+    }
+}
+
+@media (min-width: 1025px) {
+    .blog-cards {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+    }
+}

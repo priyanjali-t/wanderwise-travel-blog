@@ -1,0 +1,15 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Sample Blog Post",
+      "excerpt": "This is a sample blog post excerpt.",
+      "content": "Full blog post content goes here...",
+      "author": "Sample Author",
+      "date": "2023-01-01",
+      "category": "Travel Tips",
+      "image": "sample-image.jpg",
+      "tags": ["travel", "adventure", "tips"]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - WanderWise</title>
+    <link rel="preload" href="../assets/css/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/navbar.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="../assets/css/blog.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body>
+    <div id="header"></div>
+    
+    <main>
+        <!-- Page Title Section -->
+        <section class="page-title">
+            <div class="container">
+                <h2 class="handwritten">Explore Our Travel Stories</h2>
+            </div>
+        </section>
+
+        <!-- Category Filter Tabs -->
+        <section class="category-filters">
+            <div class="container">
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="destinations">Destinations</button>
+                    <button class="filter-btn" data-category="tips">Tips</button>
+                    <button class="filter-btn" data-category="food">Food</button>
+                    <button class="filter-btn" data-category="gear">Gear</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Grid Section -->
+        <section class="blog-grid">
+            <div class="container">
+                <div class="blog-cards" id="blogCardsContainer">
+                    <!-- Blog Card 1 -->
+                    <div class="blog-card" data-category="destinations">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-1.jpg');">
+                            <span class="category-pill">Destinations</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Hidden Gems of Southeast Asia</h3>
+                            <p class="blog-description">Discover the secret destinations that few travelers know about in Southeast Asia, from untouched beaches to ancient temples.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Alex Johnson</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">June 15, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 2 -->
+                    <div class="blog-card" data-category="tips">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-2.jpg');">
+                            <span class="category-pill">Tips</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Packing Essentials for Backpackers</h3>
+                            <p class="blog-description">Learn what items are truly essential when packing for a backpacking adventure to ensure comfort and efficiency.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Sarah Williams</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">June 10, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 3 -->
+                    <div class="blog-card" data-category="food">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-3.jpg');">
+                            <span class="category-pill">Food</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Street Food Adventures in Bangkok</h3>
+                            <p class="blog-description">Embark on a culinary journey through Bangkok's bustling street food scene and discover the best local flavors.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Michael Chen</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">June 5, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 4 -->
+                    <div class="blog-card" data-category="gear">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-4.jpg');">
+                            <span class="category-pill">Gear</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Best Travel Cameras for Every Budget</h3>
+                            <p class="blog-description">Find the perfect camera for your travel adventures, from budget-friendly options to professional gear.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Emma Rodriguez</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">May 28, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 5 -->
+                    <div class="blog-card" data-category="destinations">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-5.jpg');">
+                            <span class="category-pill">Destinations</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Northern Lights in Iceland</h3>
+                            <p class="blog-description">Experience the magical phenomenon of the Northern Lights in Iceland with our comprehensive guide.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">David Thompson</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">May 20, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 6 -->
+                    <div class="blog-card" data-category="tips">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-6.jpg');">
+                            <span class="category-pill">Tips</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Staying Safe While Traveling Solo</h3>
+                            <p class="blog-description">Essential safety tips and advice for solo travelers to ensure a secure and enjoyable journey.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Jessica Lee</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">May 15, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 7 -->
+                    <div class="blog-card" data-category="food">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-7.jpg');">
+                            <span class="category-pill">Food</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Traditional Italian Pasta Making</h3>
+                            <p class="blog-description">Learn the art of making authentic Italian pasta with local chefs in the heart of Tuscany.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Robert Garcia</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">May 10, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 8 -->
+                    <div class="blog-card" data-category="gear">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-8.jpg');">
+                            <span class="category-pill">Gear</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Essential Hiking Boots Guide</h3>
+                            <p class="blog-description">A comprehensive guide to choosing the perfect hiking boots for your outdoor adventures.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Thomas Miller</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">May 5, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 9 -->
+                    <div class="blog-card" data-category="destinations">
+                        <div class="blog-image" style="background-image: url('../assets/images/blog/blog-9.jpg');">
+                            <span class="category-pill">Destinations</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title handwritten">Safari Adventures in Kenya</h3>
+                            <p class="blog-description">Experience the thrill of a safari in Kenya's famous national parks and reserves.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <span class="author-icon">👤</span>
+                                    <span class="author-name">Olivia Parker</span>
+                                </div>
+                                <div class="date">
+                                    <span class="date-icon">📅</span>
+                                    <span class="publish-date">April 28, 2024</span>
+                                </div>
+                            </div>
+                            <a href="#" class="read-more">Read more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Load More Button -->
+        <section class="load-more-section">
+            <div class="container">
+                <button class="load-more-btn" id="loadMoreBtn">Load More Stories</button>
+            </div>
+        </section>
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script src="../assets/js/data-manager.js" defer></script>
+    <script src="../assets/js/navbar.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/blog.js" defer></script>
+</body>
+</html>

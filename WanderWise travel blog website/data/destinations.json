@@ -1,0 +1,15 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Sample Destination",
+      "description": "This is a sample destination description.",
+      "location": "Sample Location",
+      "image": "sample-destination.jpg",
+      "category": "Beach",
+      "rating": 4.5,
+      "bestTimeToVisit": "Summer",
+      "tags": ["beach", "relaxation", "tropical"]
+    }
+  ]
+}

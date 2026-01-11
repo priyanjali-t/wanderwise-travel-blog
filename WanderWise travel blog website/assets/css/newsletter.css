@@ -1,0 +1,183 @@
+/* Subscribe Page Styles */
+/* Contains styles for the Subscribe page layout and components */
+
+/* Body and Container Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Light neutral background */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Subscription Card */
+.subscription-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Heading Styles */
+.card-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #333;
+    font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.card-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Benefits List */
+.benefits-list {
+    text-align: left;
+    margin-bottom: 30px;
+    padding-left: 0;
+}
+
+.benefits-list li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.5;
+}
+
+.check-icon {
+    color: #28a745; /* Green check icon */
+    font-size: 1.2rem;
+    margin-top: 3px;
+}
+
+/* Subscription Form */
+.subscription-form {
+    margin-bottom: 20px;
+}
+
+.email-input {
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.email-input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #28a745; /* Green */
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-btn:hover {
+    background-color: #218838;
+}
+
+.subscribe-btn:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+.privacy-text {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    margin-top: 40px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.testimonial-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #007bff;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.testimonial-author {
+    font-weight: bold;
+    color: #333;
+}
+
+.testimonial-role {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .subscription-card {
+        padding: 30px 20px;
+        width: 95%;
+    }
+    
+    .card-title {
+        font-size: 2rem;
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .subscription-card {
+        padding: 25px 15px;
+    }
+    
+    .card-title {
+        font-size: 1.8rem;
+    }
+}
